@@ -69,7 +69,4 @@ Positive Sentiment
 - sentiment_analysis.ipynb
 - IMDB Dataset.csv
 
----
 
-## Author
-Tejashree PN
